@@ -1,0 +1,23 @@
+{
+  "base": "/blackline/",
+  "mode": "test",
+  "gzipLevel": 6,
+  "sizes": {
+    "application": {
+      "bytes": 67111,
+      "gzipBytes": 25121
+    },
+    "stylesheet": {
+      "bytes": 10753,
+      "gzipBytes": 3191
+    },
+    "worker": {
+      "bytes": 5214,
+      "gzipBytes": 2064
+    }
+  },
+  "resourcePaths": "pass",
+  "diagnostics": true,
+  "mediaFiles": 0,
+  "httpServing": "not tested"
+}

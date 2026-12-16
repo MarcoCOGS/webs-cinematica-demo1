@@ -1,0 +1,166 @@
+@import "./reference.css";
+
+:root {
+  color-scheme: dark;
+}
+[hidden] {
+  display: none !important;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 12px;
+  left: 18px;
+  background: var(--ink);
+  color: var(--ground);
+  padding: 12px 18px;
+  transform: translateY(-160%);
+}
+.skip-link:focus-visible {
+  transform: none;
+}
+#configurator {
+  position: fixed;
+  inset: 0;
+  z-index: 31;
+  pointer-events: none;
+}
+#configurator[aria-hidden="false"] #out,
+#configurator[aria-hidden="false"] #bay {
+  pointer-events: auto;
+}
+#out {
+  pointer-events: none;
+}
+#rotation-controls {
+  position: fixed;
+  inset: 43% var(--m) auto;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+#rotation-controls button,
+.motion-control {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(238, 243, 255, 0.5);
+  background: rgba(5, 7, 12, 0.8);
+  color: var(--ink);
+  font-size: 30px;
+  opacity: 0;
+  pointer-events: auto;
+}
+#rotation-controls button:focus-visible,
+#rotation-controls button:hover,
+.motion-control:focus-visible,
+.motion-control:hover {
+  opacity: 1;
+}
+.motion-control {
+  position: fixed;
+  z-index: 32;
+  right: var(--m);
+  bottom: max(18px, env(safe-area-inset-bottom));
+  font-size: 18px;
+}
+#asset-status {
+  position: fixed;
+  z-index: 40;
+  bottom: 12px;
+  left: var(--m);
+  max-width: 32em;
+  font-size: 13px;
+  color: var(--soft);
+  background: rgba(5, 7, 12, 0.86);
+  padding: 8px 12px;
+}
+#nav {
+  padding-left: max(var(--m), env(safe-area-inset-left));
+  padding-right: max(var(--m), env(safe-area-inset-right));
+  padding-top: max(clamp(14px, 1.8vw, 26px), env(safe-area-inset-top));
+}
+.cue {
+  scroll-margin-top: 110px;
+}
+#view.drag {
+  user-select: none;
+}
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  transition: none !important;
+  animation: none !important;
+}
+.static-mode #view,
+.static-mode #probe,
+.static-mode #hots,
+.static-mode #track,
+.static-mode #shadeL,
+.static-mode #shadeB,
+.static-mode #configurator,
+.static-mode #veil,
+.no-js #view,
+.no-js #probe,
+.no-js #hots,
+.no-js #track,
+.no-js #shadeL,
+.no-js #shadeB,
+.no-js #configurator,
+.no-js #veil {
+  display: none;
+}
+.static-mode #nav,
+.no-js #nav {
+  position: sticky;
+  background: var(--ground);
+}
+.static-mode main,
+.no-js main {
+  padding: 2rem var(--m);
+}
+.static-mode .cue,
+.no-js .cue {
+  position: relative;
+  inset: auto;
+  width: min(100%, 900px);
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto;
+  margin: 4rem auto 7rem;
+  text-align: left;
+}
+.static-mode #c-light h2,
+.no-js #c-light h2 {
+  color: var(--ink);
+}
+.static-mode main::before,
+.no-js main::before {
+  content: "";
+  display: block;
+  height: 50vh;
+  background: url("/media/blackline/2f62de9ec9/s/start.webp") center/cover;
+}
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+@media (max-width: 760px) {
+  #rotation-controls {
+    top: 40%;
+  }
+  .tall .cue {
+    bottom: max(clamp(22px, 4.5vh, 60px), env(safe-area-inset-bottom));
+  }
+}

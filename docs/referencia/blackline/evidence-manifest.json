@@ -1,0 +1,144 @@
+{
+  "reference_url": "https://ascentastudio.com/blackline/",
+  "observed_at": "2026-12-15T23:18:24.165Z",
+  "asset_version": "?v=2f62de9ec9",
+  "files": [
+    {
+      "path": "audit.json",
+      "bytes": 11465,
+      "sha256": "5fc4355adb7e1eaac736e653a67da14d317d1396dd62ef1407823e236fd45fdc"
+    },
+    {
+      "path": "capturas/02-wash.png",
+      "bytes": 1433736,
+      "sha256": "3dfdbea2cc3fccf9544724165d7a2737bc60d5a7e9028eae2071db1dd7489c9f"
+    },
+    {
+      "path": "capturas/03-polish.png",
+      "bytes": 1485625,
+      "sha256": "85604173a391fb4cba1380bc2214ef0d8987ee8aad64f8eb0f4cb60a7b20e4e3"
+    },
+    {
+      "path": "capturas/04-bike.png",
+      "bytes": 1470684,
+      "sha256": "8fa79f761c3bd3ca11551f216591c4aa128cbfcc7086932ff91ac369e57e03dd"
+    },
+    {
+      "path": "capturas/05-coating.png",
+      "bytes": 1499281,
+      "sha256": "91ac3ad667fac589a315a0a656c0543e5ded6667dff5819ffae5b239f21cbb5d"
+    },
+    {
+      "path": "capturas/06-light.png",
+      "bytes": 202071,
+      "sha256": "b2f040acbdcc9511a07dfd18d4d08344bd6e50c065d56e21544024c3e1007232"
+    },
+    {
+      "path": "capturas/07-wrap.png",
+      "bytes": 1460100,
+      "sha256": "8cdf87fbf9ac9e5c97e0745665a0096189de6d1b7a55f66b48f1350f13806863"
+    },
+    {
+      "path": "capturas/08-book.png",
+      "bytes": 1460745,
+      "sha256": "9a31c49829963b6854b26f86c2d90f40d9539c0cda26999f4a1c86f7d1852e6b"
+    },
+    {
+      "path": "capturas/09-car-bay.png",
+      "bytes": 1632098,
+      "sha256": "e878bda09fd8d7283139a6356c686caf6434d80159342899d437e1fc4321a93e"
+    },
+    {
+      "path": "capturas/10-car-red.png",
+      "bytes": 1697664,
+      "sha256": "95022bbe2401dfa51dec3a8a22d4995b68cc0c0c3e883e88f3acebc426f1100d"
+    },
+    {
+      "path": "capturas/11-car-rotation.png",
+      "bytes": 1362667,
+      "sha256": "e00d9cb8700b175115e675a54cc0f1d19ae780607b732db04e1e351437bbac7e"
+    },
+    {
+      "path": "capturas/12-bike-bay.png",
+      "bytes": 1755203,
+      "sha256": "b6d049759f2a8d490dbee599b5777cf5a3464cb2c1cda2c7151d77d52f569a1d"
+    },
+    {
+      "path": "capturas/desktop-hero.png",
+      "bytes": 1725688,
+      "sha256": "b1c94d1fff7b7d91d4fd730b575e23b9e980b8655723d168085c3959192dbb05"
+    },
+    {
+      "path": "capturas/mobile-01-hero.png",
+      "bytes": 1425535,
+      "sha256": "2946dd2127382d9f99c38d49387a88f66774c9644401ed58f985e8a908bed56e"
+    },
+    {
+      "path": "capturas/mobile-02-wash.png",
+      "bytes": 1309602,
+      "sha256": "dc2337bf7d5db809aed51a17c429416fae5fe8c5f9fe0c472eb619737a6b0fc4"
+    },
+    {
+      "path": "capturas/mobile-03-bike.png",
+      "bytes": 1168307,
+      "sha256": "9437426f2e17f4ce85c899a2091a4c73b355e1d72d9ed3303298aa8fb884900f"
+    },
+    {
+      "path": "capturas/mobile-04-coat.png",
+      "bytes": 1033200,
+      "sha256": "e9ea66e849324fd78808b664155537eca92e3496e1ae3633c9a1bc64dcf72449"
+    },
+    {
+      "path": "capturas/mobile-05-light.png",
+      "bytes": 182255,
+      "sha256": "09942d9ff5e42e7c0415bee92cc070881358b9c13a76bc766de3e112b7785833"
+    },
+    {
+      "path": "capturas/mobile-06-wrap.png",
+      "bytes": 1355538,
+      "sha256": "56234255e1d288cee4a1c5634b926b86431a160a253c82281a0875873949277e"
+    },
+    {
+      "path": "capturas/mobile-07-book.png",
+      "bytes": 1145613,
+      "sha256": "7b095979725679fdbe816e8562c0de8c752ce7a8b9eba51bf0f2748f4adff49d"
+    },
+    {
+      "path": "capturas/mobile-08-bike.png",
+      "bytes": 1497145,
+      "sha256": "32a1c5c56108d576db531ae8f4e9a98e22e06478ad3f3866cc2981ecfa775181"
+    },
+    {
+      "path": "sequence-index.json",
+      "bytes": 78537,
+      "sha256": "9a10b2ec56d94b745e5ccaee10e5c482d92aea48b22de1570aaaa58acc2a180e"
+    },
+    {
+      "path": "source/original.html",
+      "bytes": 64311,
+      "sha256": "a04f462a6d03441c870224d499edde2bc6ef4d180b6f9ea491b6a1c3e5b05165"
+    },
+    {
+      "path": "source/script-original.js",
+      "bytes": 50210,
+      "sha256": "f6bbb360a3105686b0bbd7e25c623a47430da5e163748d542935baf1a5373481"
+    },
+    {
+      "path": "source/styles-original.css",
+      "bytes": 7914,
+      "sha256": "edf1910391f8f674cd43762e49900356e32f4d428aa180335c7f5572289de01e"
+    },
+    {
+      "path": "traces/desktop-load-trace.json.gz",
+      "bytes": 3417652,
+      "sha256": "04cb104b197ca48f991a0f60d64e7f09ef3757fe447f821911507e42e007cf32"
+    },
+    {
+      "path": "traces/mobile-load-trace.json.gz",
+      "bytes": 3874586,
+      "sha256": "c2904575bfdc4f2ceb8e401c9ce7f020d5df9c94148acfd2f9a579234875e5e1"
+    }
+  ],
+  "media_downloaded_to_project": false,
+  "sequence_index_derivation": "DATA literal extracted from saved source; leading decimal points normalized for JSON; no website JavaScript executed"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "blackline-cinematic-replica",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test-isolation=none --test tests/unit/*.test.ts",
+    "test:build": "vite build --mode test --outDir dist-test",
+    "test:e2e": "playwright test",
+    "assets:fetch": "node scripts/fetch-reference-assets.mjs",
+    "assets:verify": "node scripts/verify-assets.mjs",
+    "build:verify": "node scripts/verify-build.mjs",
+    "format": "prettier --write src scripts/*.mjs tests index.html vite.config.ts playwright.config.ts tsconfig.json package.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.19.2",
+    "prettier": "3.9.8",
+    "typescript": "6.0.3",
+    "vite": "8.3.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "base": "/",
+  "mode": "production",
+  "gzipLevel": 6,
+  "sizes": {
+    "application": {
+      "bytes": 66904,
+      "gzipBytes": 25026
+    },
+    "stylesheet": {
+      "bytes": 10733,
+      "gzipBytes": 3190
+    },
+    "worker": {
+      "bytes": 5231,
+      "gzipBytes": 2077
+    }
+  },
+  "resourcePaths": "pass",
+  "diagnostics": false,
+  "mediaFiles": 67,
+  "httpServing": "not tested"
+}

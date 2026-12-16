@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Blackline: Car detailing website concept by Ascenta Studio</title>
+
+    <meta
+      name="description"
+      content="Car detailing website concept by Ascenta Studio: hand wash, paint correction, ceramic coating and wraps. Open the live site."
+    />
+
+    <meta name="theme-color" content="#05070c" />
+    <script>
+      document.documentElement.classList.remove("no-js");
+      setTimeout(() => {
+        if (!document.documentElement.dataset.sceneReady)
+          document.documentElement.classList.add("static-mode");
+      }, 10000);
+    </script>
+    <link
+      rel="preload"
+      href="%BASE_URL%media/blackline/2f62de9ec9/archivo.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%media/blackline/2f62de9ec9/s/start.webp"
+      media="(orientation:landscape) and (min-width:700px) and (min-height:700px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%media/blackline/2f62de9ec9/sm/start.webp"
+      media="(orientation:landscape) and (max-height:699px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%media/blackline/2f62de9ec9/sv/start.webp"
+      media="(orientation:portrait)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="%BASE_URL%media/blackline/2f62de9ec9/sv/pl_start0.webp"
+      media="(orientation:portrait)"
+    />
+
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div id="probe" aria-hidden="true"></div>
+    <div id="view" aria-hidden="true">
+      <div id="stage">
+        <div id="fx">
+          <canvas id="film" width="1920" height="1080"></canvas>
+          <img
+            id="st-hero"
+            alt=""
+            decoding="async"
+            width="1920"
+            height="1080"
+          />
+          <video
+            id="lp-hero"
+            muted
+            playsinline
+            loop
+            preload="none"
+            data-src="%BASE_URL%media/blackline/2f62de9ec9/m/hero_humo.mp4"
+          ></video>
+          <img
+            id="st-start"
+            alt=""
+            decoding="async"
+            width="1920"
+            height="1080"
+          /><img
+            id="st-veh"
+            alt=""
+            decoding="async"
+            width="1920"
+            height="1080"
+          />
+          <img
+            id="st-base"
+            alt=""
+            decoding="async"
+            width="1920"
+            height="1080"
+          /><img id="st-a" class="now" alt="" width="1920" height="1080" /><img
+            id="st-b"
+            class="now"
+            alt=""
+            width="1920"
+            height="1080"
+          />
+        </div>
+        <img class="pl" id="pl-start0" alt="" width="1920" height="1080" /><img
+          class="pl"
+          id="pl-start1"
+          alt=""
+          width="1920"
+          height="1080"
+        /><img class="pl" id="pl-hero" alt="" width="1920" height="1080" /><img
+          class="pl"
+          id="pl-moto"
+          alt=""
+          width="1920"
+          height="1080"
+        /><img class="pl" id="pl-coche" alt="" width="1920" height="1080" />
+        <div id="bar"></div>
+      </div>
+    </div>
+    <div id="shadeL"></div>
+    <div id="shadeB"></div>
+    <div id="hots" inert aria-hidden="true">
+      <button class="hot" id="hmoto">
+        <span class="chip">Wrap the bike</span>
+      </button>
+      <button class="hot" id="hcoche">
+        <span class="chip">Wrap the car</span>
+      </button>
+    </div>
+    <header id="nav">
+      <a class="mark" href="#top" data-go="top">BLACKLINE</a>
+      <a class="l" href="#detailing" data-go="wash">Detailing</a>
+      <a class="l" href="#coating" data-go="coat">Coating</a>
+      <a class="l" href="#wraps" data-go="wrap">Wraps</a>
+      <a class="btn s" href="#book" data-go="book">Book a slot</a>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="cue" id="c-hero" data-pos="mid">
+        <h1 id="top">Better than the day you bought it.</h1>
+        <p>
+          Blackline is a detailing and wrap studio for cars and motorcycles. We
+          wash by hand, polish the paint flat, coat it, or change its colour.
+        </p>
+        <div class="row">
+          <button class="btn big" id="cleanit">Clean it</button
+          ><a class="link" href="#book" data-go="book">Book a slot</a>
+        </div>
+      </section>
+      <section class="cue" id="c-wash" data-pos="mid">
+        <h2 id="detailing">Hand wash. Soft mitts only.</h2>
+        <p>
+          Snow foam lifts the grit before anything touches the paint. Then two
+          buckets, and the wheels, arches and door shuts each get their own.
+        </p>
+      </section>
+      <section class="cue" id="c-polish" data-pos="mid">
+        <h2>Then we polish the paint flat.</h2>
+        <p>
+          Swirls and wash marks sit in the top of the clear coat. We machine
+          polish them out in stages, until the ceiling lights reflect as
+          straight lines.
+        </p>
+      </section>
+      <section class="cue" id="c-bike" data-pos="mid">
+        <h2>Bikes get the same bench.</h2>
+        <p>
+          Fairings, tank, wheels, the chain side. Same process, smaller brushes.
+        </p>
+      </section>
+      <section class="cue" id="c-coat" data-pos="mid">
+        <h2 id="coating">Ceramic coating keeps it there.</h2>
+        <p>
+          A hard, slick layer over the corrected paint and the lights. Water
+          beads and runs off, dirt has less to hold on to, and washing gets
+          quicker.
+        </p>
+      </section>
+      <section class="cue" id="c-light" data-pos="mid">
+        <h2>Or change the colour.</h2>
+      </section>
+      <section class="cue" id="c-wrap" data-pos="top">
+        <h2 id="wraps">Same car. Same bike. New colour.</h2>
+        <p>
+          A full wrap covers every painted panel in vinyl, and peels off cleanly
+          the day you want your paint back. Pick one and see it wrapped.
+        </p>
+      </section>
+      <section class="cue" id="c-end" data-pos="mid">
+        <h2>Bring it in.</h2>
+        <p>
+          Tell us what you drive and what you want done. We reply with a price
+          and the next free slot.
+        </p>
+        <form id="book">
+          <label
+            >Your name<input name="name" autocomplete="name" required
+          /></label>
+          <label
+            >What you drive or ride<input
+              name="vehicle"
+              autocomplete="off"
+              placeholder="BMW M4, 2023"
+              required
+          /></label>
+          <label
+            >What you want done<select name="service">
+              <option>Detailing</option>
+              <option>Paint correction</option>
+              <option>Ceramic coating</option>
+              <option>Colour-change wrap</option>
+              <option>I'd like advice</option>
+            </select></label
+          >
+          <button class="btn" id="book-submit" type="submit" disabled>
+            Ask for a price
+          </button>
+        </form>
+        <small id="demo" role="status"
+          >Design showcase by
+          <a href="https://ascentastudio.com/">Ascenta Studio</a>. Bookings are
+          unavailable.</small
+        >
+      </section>
+    </main>
+    <div
+      id="configurator"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bay-h"
+      aria-describedby="keyboard-help"
+      inert
+      aria-hidden="true"
+    >
+      <button class="btn s" id="out">&larr; Back to the garage</button>
+      <p class="sr-only" id="keyboard-help">
+        Drag to rotate. Use the left and right arrow keys, or the turn buttons.
+        Press Escape to return to the garage.
+      </p>
+      <div id="rotation-controls">
+        <button type="button" id="turn-left" aria-label="Turn vehicle left">
+          ‹</button
+        ><button type="button" id="turn-right" aria-label="Turn vehicle right">
+          ›
+        </button>
+      </div>
+      <div id="bay">
+        <div id="tip">Drag to turn it round</div>
+        <h2 id="bay-h">Pick a wrap for the bike.</h2>
+        <div id="sw" role="group" aria-label="Wrap colour"></div>
+      </div>
+    </div>
+    <button
+      id="motion-toggle"
+      class="motion-control"
+      aria-label="Pause ambient animation"
+      aria-pressed="false"
+      hidden
+    >
+      Ⅱ
+    </button>
+    <p id="asset-status" role="status" hidden></p>
+    <div id="track"></div>
+    <div id="veil" aria-hidden="true"><b>BLACKLINE</b></div>
+  </body>
+</html>

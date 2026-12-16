@@ -1,0 +1,9 @@
+{
+  "decoder": "Pillow/libwebp",
+  "counts": {
+    "high": 3121,
+    "preview": 1009,
+    "still": 36
+  },
+  "errors": []
+}

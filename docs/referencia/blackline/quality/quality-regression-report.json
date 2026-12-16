@@ -1,0 +1,103 @@
+{
+  "dateLocal": "2026-12-15 America/Lima",
+  "replica": "http://localhost:5173/",
+  "reference": "https://ascentastudio.com/blackline/",
+  "scope": "Chromium; targeted quality regression, not full application acceptance",
+  "before": {
+    "rendered": "film:90:90:low",
+    "error": "Failed to execute 'fetch' on 'WorkerGlobalScope': Illegal invocation",
+    "highFramesReceived": 0,
+    "previewDimensions": [
+      640,
+      360
+    ]
+  },
+  "fix": "Bind native fetch to globalThis in RangeClient",
+  "comparisonViewport": [
+    1440,
+    900,
+    1
+  ],
+  "comparisons": [
+    {
+      "frame": 28,
+      "originalRendered": "film28h",
+      "replicaRendered": "film:28:28:high",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "sameCanvasPixels": true,
+      "pixelsSha256": "ddbee89cdbefda78632ddf99fe7fe8ba3f84ef1a5ab61b1b4b93c0ddc5940143",
+      "sameStageTransform": true
+    },
+    {
+      "frame": 90,
+      "originalRendered": "film90h",
+      "replicaRendered": "film:90:90:high",
+      "canvas": [
+        1920,
+        1080
+      ],
+      "sameCanvasPixels": true,
+      "pixelsSha256": "a5f7638b9a5656943e6fe820e67a2d7dab52d0f89e7c2f7ed692c33cdd9e621f",
+      "sameStageTransform": true
+    }
+  ],
+  "additionalChecks": [
+    {
+      "case": "retina",
+      "viewport": [
+        1440,
+        900,
+        2
+      ],
+      "canvas": [
+        2560,
+        1440
+      ],
+      "profile": "g",
+      "worker": true,
+      "rendered": "film:28:28:high",
+      "error": null
+    },
+    {
+      "case": "mobile",
+      "viewport": [
+        390,
+        844,
+        2
+      ],
+      "canvas": [
+        1024,
+        1280
+      ],
+      "profile": "m",
+      "worker": true,
+      "rendered": "film:28:28:high",
+      "error": null
+    },
+    {
+      "case": "main-thread",
+      "viewport": [
+        1440,
+        900,
+        1
+      ],
+      "canvas": [
+        1920,
+        1080
+      ],
+      "profile": "f",
+      "worker": false,
+      "rendered": "film:28:28:high",
+      "error": null
+    }
+  ],
+  "httpRange": {
+    "status": 206,
+    "contentRange": "bytes 0-11/23842616",
+    "bytes": 12,
+    "signature": "RIFF\u00b6\u009d\u0001\u0000WEBP"
+  }
+}
